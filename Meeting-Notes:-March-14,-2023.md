@@ -7,6 +7,7 @@ _Everyone provides short update on work done since last meeting._
 # Questions, Comments, Concerns
 _Discuss current/future issues related to project, good methods for completing work, feedback, etc._
 * Combining csv files into one for individual dataset groups in HDF5 file
+* Method for transferring csv files into hdf5 "dataset" format -> use NumPy?
 * **Adding new 'Label' column in csv file**
   * Do we want this column to be numeric (i.e., 0 for walking, 1 for jumping) OR string (i.e., 'walk', 'jump')
   * have to ensure we label the segments accurately
