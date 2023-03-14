@@ -6,6 +6,8 @@ _Everyone provides short update on work done since last meeting._
 
 # Questions, Comments, Concerns
 _Discuss current/future issues related to project, good methods for completing work, feedback, etc._
+* operate on main hdf5 creating file, so will remake file every time
+
 * Combining csv files into one for individual dataset groups in HDF5 file
 * Method for transferring csv files into hdf5 "dataset" format -> use NumPy?
 * **Adding new 'Label' column in csv file**
