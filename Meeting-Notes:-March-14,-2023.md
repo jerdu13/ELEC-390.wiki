@@ -28,3 +28,8 @@ _Discuss current/future issues related to project, good methods for completing w
 * Everyone add their individual datasets to HDF5
 * one person work on shuffling/splitting data for train/test datasets
 * two people work on Step 3 -> deciding what types of visualization, how much, then creating scripts to get plots
+
+# Notes
+* add 2 new columns to csv files, second last is 0 for walk, 1 for jump, last column is 0 for body, 1 for hand
+* Time column (1st) not relevant for our use
+
