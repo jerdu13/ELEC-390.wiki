@@ -22,3 +22,7 @@ _Discuss current/future issues related to project, good methods for completing w
 * Add individual datasets to HDF5 file (_single_ CSVs inside each folder, with new label column on far right)
 * read up here: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html or wait until they cover how to efficiently shuffle/split the data in lecture (apparently soon), so that we can store datasets in our Train/Test folders
 * Start considering Step 3 -> how we want to visualize our data (what kinds of visualization, for what data, and how much)
+
+* Everyone add their individual datasets to HDF5
+* one person work on shuffling/splitting data for train/test datasets
+* two people work on Step 3 -> deciding what types of visualization, how much, then creating scripts to get plots
