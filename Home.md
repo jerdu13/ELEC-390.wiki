@@ -9,6 +9,10 @@ Welcome to the ELEC-390 wiki!
   * create two new columns on the far right:
     * second-last column: Header will be "Action"; and value will either be 0 for walking, 1 for jumping
     * last column: Header will be "Placement"; and value will either be 0 for on body, 1 for in hand
+* Write our datasets to our groups in the HDF5 file
+  * Edit the hdf5.py file, adding lines to import your csv file and then transfer the data to a dataset in your Group
+  * Use Pandas to import csv file into a DataFrame
+  * Write the DataFrame into a dataset in your Group
 * Jeremy: learn/create code for shuffling/splitting data, for the train/test datasets
 * Ryan, Louie: Begin work on Step 3 - Visualization
   * Decide on what types of visualization are needed and how much
