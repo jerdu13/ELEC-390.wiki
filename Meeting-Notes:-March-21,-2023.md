@@ -14,5 +14,10 @@ _Discuss current/future issues related to project, good methods for completing w
 
 
 # Additional Notes
-
+Procedure for shuffling/splitting
+* Combine all data into datasets
+* Shuffle data in dataset (switching segments)
+  * figure out how to split into ~5sec windows, then shuffle these windows
+* Take top 90% for training, take bottom 10%
+* save into train/test location in hdf5
 
