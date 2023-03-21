@@ -1,7 +1,5 @@
-Welcome to the ELEC-390 wiki!
-
 ### Next Meeting: **Tuesday, March 21, 2023 @ 5:30pm, ILC room 224**
- * Meeting notes: XXXX
+ * [Meeting Notes: March 21, 2023](https://github.com/jerdu13/ELEC-390/wiki/Meeting-Notes:-March-21,-2023)
 
 ## Task list: Week 9 (Mar 14-20):
 * Reformat our individual datasets according to our agreed upon conventions:
