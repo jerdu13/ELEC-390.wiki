@@ -1,4 +1,4 @@
-### Next Meeting: **~Tuesday, March 28~ Thursday, March 30, 2023 @ 5:30pm, ILC room 222**
+### Next Meeting: **~Tuesday, March 28~ Thursday, March 30, 2023 @ 5:30pm, ILC room 221**
  * [Meeting Notes: March 21, 2023](https://github.com/jerdu13/ELEC-390/wiki/Meeting-Notes:-March-21,-2023)
 
 ## Task list: Week 10 (Mar 14-20):
