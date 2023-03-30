@@ -18,3 +18,11 @@
     * Edit the hdf5.py file, adding lines to import your csv file and then transfer the data to a dataset in your Group
     * Use NumPy to import csv file into a float array
     * Write the NumPy array into a dataset in your Group
+
+Notes:
+* make more modular accel vs time script
+* Next meeting at 6:30pm next Thursday
+* get part 2/3 done
+* Work on part 4/5 together, we reviewed it last meeting
+* starting next week, want to work on parts 6/7
+* set up a word document to start adding info and plots to (Ryan)
