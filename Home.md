@@ -28,7 +28,7 @@ All:
     * Use NumPy to import csv file into a float array
     * Write the NumPy array into a dataset in your Group
 
-What's done:
+## Project Progress:
 * Step 1 ✔️
 * Step 2 ➖ (in progress, have the individual datasets stored but just need the split/shuffled Train and Test)
 * Step 3 ➖ (in progress, have only 2 more visualization scripts to make)
