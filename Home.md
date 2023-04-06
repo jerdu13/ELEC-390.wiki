@@ -1,5 +1,6 @@
 ### Next Meeting: **Tuesday, April 11, 2023 @ 2:30pm, ILC room 221**
 
+
 ## Task list: Week 12 (Apr 6-11):
 Jeremy: 
 * Finish script for splitting data into 5sec segments, then shuffling, then dividing to train/test datasets
