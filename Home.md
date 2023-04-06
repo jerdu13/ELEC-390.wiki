@@ -32,9 +32,11 @@ What's done:
 * Step 1 ✔️
 * Step 2 ➖ (in progress, have the individual datasets stored but just need the split/shuffled Train and Test)
 * Step 3 ➖ (in progress, have only 2 more visualization scripts to make)
-* Step 4 ✖️
-* Step 5 ✖️
-* Step 6 ✖️
+* Step 4 ✖️ (working on this week)
+* Step 5 ✖️ (working on this week)
+* Step 6 ✖️ (working on this week)
 * Step 7 ✖️
+* Step 8 ✖️
+* Step 9 ✖️ (working on this week)
 
 
